@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOON STAR - First Robotics Competition</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="moonstar logo-Photoroom.png" alt="MoonStar Logo" class="logo-img">
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#anasayfa" class="nav-link" data-tr="Anasayfa" data-en="Home">Anasayfa</a></li>
+                <li><a href="#hakkimizda" class="nav-link" data-tr="Hakkımızda" data-en="About Us">Hakkımızda</a></li>
+                <li><a href="#frc-nedir" class="nav-link" data-tr="FRC Nedir?" data-en="What is FRC?">FRC Nedir?</a></li>
+                <li><a href="#basarilarimiz" class="nav-link" data-tr="Başarılarımız" data-en="Our Achievements">Başarılarımız</a></li>
+                <li><a href="#sponsorlar" class="nav-link" data-tr="Sponsorlarımız" data-en="Sponsors">Sponsorlarımız</a></li>
+                <li><a href="#iletisim" class="nav-link" data-tr="İletişim" data-en="Contact">İletişim</a></li>
+            </ul>
+            <div class="language-switch">
+                <span class="lang-label" data-tr="TR" data-en="EN">TR</span>
+                <label class="switch">
+                    <input type="checkbox" id="language-toggle">
+                    <span class="slider"></span>
+                </label>
+                <span class="lang-label" data-tr="EN" data-en="TR">EN</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Anasayfa Section -->
+    <section id="anasayfa" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">MOON STAR ROBOTICS</span>
+                <span class="title-line">TEAM #7444</span>
+            </h1>
+            <p class="hero-subtitle" data-tr="Geleceği İnşa Ediyoruz" data-en="Building the Future">Geleceği İnşa Ediyoruz</p>
+            <a href="#hakkimizda" class="cta-button" data-tr="Keşfet" data-en="Explore">Keşfet</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Hakkımızda Section -->
+    <section id="hakkimizda" class="section">
+        <div class="container">
+            <h2 class="section-title" data-tr="Hakkımızda" data-en="About Us">Hakkımızda</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead-text" data-tr="Moon Star Robotics Takımı olarak, robotik ve teknoloji alanında yenilikçi çözümler üretmeyi hedefliyoruz." data-en="As Moon Star Robotics Team, we aim to produce innovative solutions in robotics and technology.">
+                        Moon Star Robotics Takımı olarak, robotik ve teknoloji alanında yenilikçi çözümler üretmeyi hedefliyoruz.
+                    </p>
+                    <p data-tr="Takımımız, First Robotics Competition'da mükemmellik için çalışan tutkulu öğrencilerden oluşmaktadır. Her yıl yeni bir robot tasarlayıp inşa ederek, mühendislik becerilerimizi geliştiriyor ve takım çalışmasının önemini öğreniyoruz." data-en="Our team consists of passionate students working for excellence in the First Robotics Competition. By designing and building a new robot each year, we develop our engineering skills and learn the importance of teamwork.">
+                        Takımımız, First Robotics Competition'da mükemmellik için çalışan tutkulu öğrencilerden oluşmaktadır. 
+                        Her yıl yeni bir robot tasarlayıp inşa ederek, mühendislik becerilerimizi geliştiriyor ve 
+                        takım çalışmasının önemini öğreniyoruz.
+                    </p>
+                    <p data-tr="Misyonumuz, gençleri STEM alanlarında teşvik etmek ve onlara gerçek dünya deneyimi kazandırmaktır. Takımımız, sadece robotik yarışmalarına katılmakla kalmıyor, aynı zamanda toplumumuza değer katmak için çeşitli sosyal sorumluluk projeleri de yürütmektedir." data-en="Our mission is to encourage young people in STEM fields and provide them with real-world experience. Our team not only participates in robotics competitions but also carries out various social responsibility projects to add value to our community.">
+                        Misyonumuz, gençleri STEM alanlarında teşvik etmek ve onlara gerçek dünya deneyimi kazandırmaktır. 
+                        Takımımız, sadece robotik yarışmalarına katılmakla kalmıyor, aynı zamanda toplumumuza 
+                        değer katmak için çeşitli sosyal sorumluluk projeleri de yürütmektedir.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">2018</div>
+                        <div class="stat-label" data-tr="Kuruluş Yılı" data-en="Founded">Kuruluş Yılı</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">20+</div>
+                        <div class="stat-label" data-tr="Takım Üyesi" data-en="Team Members">Takım Üyesi</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label" data-tr="Tamamlanan Proje" data-en="Completed Projects">Tamamlanan Proje</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">7</div>
+                        <div class="stat-label" data-tr="Yarışma Sezonu" data-en="Competition Seasons">Yarışma Sezonu</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FRC Nedir Section -->
+    <section id="frc-nedir" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title section-title-light" data-tr="FRC Nedir?" data-en="What is FRC?">FRC Nedir?</h2>
+            <div class="frc-content">
+                <div class="frc-text">
+                    <h3 class="frc-subtitle">First Robotics Competition</h3>
+                    <p data-tr="FIRST Robotics Competition (FRC), lise öğrencileri için düzenlenen uluslararası bir robotik yarışmasıdır. Her yıl binlerce öğrenci, mentorlar ve gönüllülerle birlikte çalışarak, altı hafta içinde endüstriyel boyutlarda robotlar tasarlar ve inşa eder." data-en="FIRST Robotics Competition (FRC) is an international robotics competition for high school students. Every year, thousands of students work with mentors and volunteers to design and build industrial-sized robots within six weeks.">
+                        FIRST Robotics Competition (FRC), lise öğrencileri için düzenlenen uluslararası bir robotik yarışmasıdır. 
+                        Her yıl binlerce öğrenci, mentorlar ve gönüllülerle birlikte çalışarak, altı hafta içinde 
+                        endüstriyel boyutlarda robotlar tasarlar ve inşa eder.
+                    </p>
+                    <p data-tr="FRC sadece bir robotik yarışması değil, aynı zamanda öğrencilere mühendislik, programlama, takım çalışması ve liderlik becerileri kazandıran kapsamlı bir eğitim programıdır. &quot;Gracious Professionalism&quot; ve &quot;Coopertition&quot; değerleriyle, yarışmacılar hem rekabet eder hem de birbirlerine yardımcı olurlar." data-en="FRC is not just a robotics competition, but also a comprehensive educational program that teaches students engineering, programming, teamwork, and leadership skills. With the values of &quot;Gracious Professionalism&quot; and &quot;Coopertition&quot;, competitors both compete and help each other.">
+                        FRC sadece bir robotik yarışması değil, aynı zamanda öğrencilere mühendislik, programlama, 
+                        takım çalışması ve liderlik becerileri kazandıran kapsamlı bir eğitim programıdır. 
+                        "Gracious Professionalism" ve "Coopertition" değerleriyle, yarışmacılar hem rekabet eder 
+                        hem de birbirlerine yardımcı olurlar.
+                    </p>
+                    <div class="frc-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">🤖</div>
+                            <h4 data-tr="Robot Tasarımı" data-en="Robot Design">Robot Tasarımı</h4>
+                            <p data-tr="Endüstriyel standartlarda robotlar tasarlayıp inşa ediyoruz" data-en="We design and build robots to industrial standards">Endüstriyel standartlarda robotlar tasarlayıp inşa ediyoruz</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">💻</div>
+                            <h4 data-tr="Programlama" data-en="Programming">Programlama</h4>
+                            <p data-tr="Java, C++ ve Python ile robot kontrol sistemleri geliştiriyoruz" data-en="We develop robot control systems with Java, C++ and Python">Java, C++ ve Python ile robot kontrol sistemleri geliştiriyoruz</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🔧</div>
+                            <h4 data-tr="Mühendislik" data-en="Engineering">Mühendislik</h4>
+                            <p data-tr="CAD tasarımından üretime kadar tüm süreçleri öğreniyoruz" data-en="We learn all processes from CAD design to production">CAD tasarımından üretime kadar tüm süreçleri öğreniyoruz</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🤝</div>
+                            <h4 data-tr="Takım Çalışması" data-en="Teamwork">Takım Çalışması</h4>
+                            <p data-tr="Birlikte çalışarak karmaşık problemleri çözüyoruz" data-en="We solve complex problems by working together">Birlikte çalışarak karmaşık problemleri çözüyoruz</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Başarılarımız Section -->
+    <section id="basarilarimiz" class="section">
+        <div class="container">
+            <h2 class="section-title" data-tr="Başarılarımız" data-en="Our Achievements">Başarılarımız</h2>
+            <p class="section-subtitle" data-tr="Yıllar boyunca elde ettiğimiz başarılar ve ödüller" data-en="Achievements and awards we have earned over the years">Yıllar boyunca elde ettiğimiz başarılar ve ödüller</p>
+            <div class="achievements-timeline">
+                <div class="achievement-item">
+                    <div class="achievement-year">2024</div>
+                    <div class="achievement-content">
+                        <div class="achievement-image">
+                            <img src="achievements/2024.jpg" alt="2024 Achievement" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="image-placeholder" style="display: none;">
+                                <span>📷</span>
+                                <p data-tr="Fotoğraf Ekle" data-en="Add Photo">Fotoğraf Ekle</p>
+                            </div>
+                        </div>
+                        <div class="achievement-text">
+                            <h3 data-tr="Regional Championship Finalisti" data-en="Regional Championship Finalist">Regional Championship Finalisti</h3>
+                            <p data-tr="Bölgesel şampiyonada finale kaldık ve en iyi robotik tasarım ödülünü kazandık." data-en="We reached the finals in the regional championship and won the best robotics design award.">Bölgesel şampiyonada finale kaldık ve en iyi robotik tasarım ödülünü kazandık.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-year">2023</div>
+                    <div class="achievement-content">
+                        <div class="achievement-image">
+                            <img src="achievements/2023.jpg" alt="2023 Achievement" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="image-placeholder" style="display: none;">
+                                <span>📷</span>
+                                <p data-tr="Fotoğraf Ekle" data-en="Add Photo">Fotoğraf Ekle</p>
+                            </div>
+                        </div>
+                        <div class="achievement-text">
+                            <h3 data-tr="İnovasyon Ödülü" data-en="Innovation Award">İnovasyon Ödülü</h3>
+                            <p data-tr="Yenilikçi robotik çözümlerimizle jüri özel ödülüne layık görüldük." data-en="We were awarded the jury special prize for our innovative robotics solutions.">Yenilikçi robotik çözümlerimizle jüri özel ödülüne layık görüldük.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-year">2022</div>
+                    <div class="achievement-content">
+                        <div class="achievement-image">
+                            <img src="achievements/2022.jpg" alt="2022 Achievement" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="image-placeholder" style="display: none;">
+                                <span>📷</span>
+                                <p data-tr="Fotoğraf Ekle" data-en="Add Photo">Fotoğraf Ekle</p>
+                            </div>
+                        </div>
+                        <div class="achievement-text">
+                            <h3 data-tr="Takım Çalışması Ödülü" data-en="Teamwork Award">Takım Çalışması Ödülü</h3>
+                            <p data-tr="Mükemmel takım çalışması ve işbirliği göstererek ödül kazandık." data-en="We won the award by demonstrating excellent teamwork and collaboration.">Mükemmel takım çalışması ve işbirliği göstererek ödül kazandık.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-year">2021</div>
+                    <div class="achievement-content">
+                        <div class="achievement-image">
+                            <img src="achievements/2021.jpg" alt="2021 Achievement" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="image-placeholder" style="display: none;">
+                                <span>📷</span>
+                                <p data-tr="Fotoğraf Ekle" data-en="Add Photo">Fotoğraf Ekle</p>
+                            </div>
+                        </div>
+                        <div class="achievement-text">
+                            <h3 data-tr="Rookie All-Star Ödülü" data-en="Rookie All-Star Award">Rookie All-Star Ödülü</h3>
+                            <p data-tr="İlk yılımızda gösterdiğimiz başarı ile rookie all-star ödülünü kazandık." data-en="We won the rookie all-star award for our success in our first year.">İlk yılımızda gösterdiğimiz başarı ile rookie all-star ödülünü kazandık.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-year">2020</div>
+                    <div class="achievement-content">
+                        <div class="achievement-image">
+                            <img src="achievements/2020.jpg" alt="2020 Achievement" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="image-placeholder" style="display: none;">
+                                <span>📷</span>
+                                <p data-tr="Fotoğraf Ekle" data-en="Add Photo">Fotoğraf Ekle</p>
+                            </div>
+                        </div>
+                        <div class="achievement-text">
+                            <h3 data-tr="En İyi Robotik Tasarım" data-en="Best Robotics Design">En İyi Robotik Tasarım</h3>
+                            <p data-tr="Yarışmada en yaratıcı ve etkili robotik tasarım ödülünü aldık." data-en="We received the award for the most creative and effective robotics design in the competition.">Yarışmada en yaratıcı ve etkili robotik tasarım ödülünü aldık.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sponsorlar Section -->
+    <section id="sponsorlar" class="section">
+        <div class="container">
+            <h2 class="section-title" data-tr="Sponsorlarımız" data-en="Our Sponsors">Sponsorlarımız</h2>
+            <p class="section-subtitle" data-tr="Bizi destekleyen değerli sponsorlarımıza teşekkür ederiz" data-en="Thank you to our valuable sponsors who support us">Bizi destekleyen değerli sponsorlarımıza teşekkür ederiz</p>
+            <div class="sponsors-grid">
+                <div class="sponsor-card">
+                    <div class="sponsor-placeholder">
+                        <span>Sponsor 1</span>
+                    </div>
+                </div>
+                <div class="sponsor-card">
+                    <div class="sponsor-placeholder">
+                        <span>Sponsor 2</span>
+                    </div>
+                </div>
+                <div class="sponsor-card">
+                    <div class="sponsor-placeholder">
+                        <span>Sponsor 3</span>
+                    </div>
+                </div>
+                <div class="sponsor-card">
+                    <div class="sponsor-placeholder">
+                        <span>Sponsor 4</span>
+                    </div>
+                </div>
+                <div class="sponsor-card">
+                    <div class="sponsor-placeholder">
+                        <span>Sponsor 5</span>
+                    </div>
+                </div>
+                <div class="sponsor-card">
+                    <div class="sponsor-placeholder">
+                        <span>Sponsor 6</span>
+                    </div>
+                </div>
+            </div>
+            <div class="sponsor-cta">
+                <p data-tr="Bizimle çalışmak ister misiniz?" data-en="Would you like to work with us?">Bizimle çalışmak ister misiniz?</p>
+                <a href="#iletisim" class="cta-button" data-tr="Sponsor Olun" data-en="Become a Sponsor">Sponsor Olun</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- İletişim Section -->
+    <section id="iletisim" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title section-title-light" data-tr="İletişim" data-en="Contact">İletişim</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 data-tr="Bize Ulaşın" data-en="Contact Us">Bize Ulaşın</h3>
+                    <p data-tr="Sorularınız, önerileriniz veya sponsorluk talepleriniz için bizimle iletişime geçebilirsiniz." data-en="You can contact us for your questions, suggestions or sponsorship requests.">Sorularınız, önerileriniz veya sponsorluk talepleriniz için bizimle iletişime geçebilirsiniz.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div>
+                                <h4 data-tr="E-posta" data-en="Email">E-posta</h4>
+                                <p>info@moonstarfrc.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div>
+                                <h4 data-tr="Telefon" data-en="Phone">Telefon</h4>
+                                <p>+90 (XXX) XXX XX XX</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4 data-tr="Adres" data-en="Address">Adres</h4>
+                                <p data-tr="İstanbul, Türkiye" data-en="Istanbul, Turkey">İstanbul, Türkiye</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                        <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" data-placeholder-tr="Adınız Soyadınız" data-placeholder-en="Your Name" placeholder="Adınız Soyadınız" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" data-placeholder-tr="E-posta Adresiniz" data-placeholder-en="Your Email" placeholder="E-posta Adresiniz" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" data-placeholder-tr="Konu" data-placeholder-en="Subject" placeholder="Konu" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" data-placeholder-tr="Mesajınız" data-placeholder-en="Your Message" placeholder="Mesajınız" required></textarea>
+                    </div>
+                    <button type="submit" class="cta-button" data-tr="Gönder" data-en="Send">Gönder</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">MoonStar</span>
+                    <p>FRC Team</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-tr="Hızlı Linkler" data-en="Quick Links">Hızlı Linkler</h4>
+                    <ul>
+                        <li><a href="#anasayfa" data-tr="Anasayfa" data-en="Home">Anasayfa</a></li>
+                        <li><a href="#hakkimizda" data-tr="Hakkımızda" data-en="About Us">Hakkımızda</a></li>
+                        <li><a href="#frc-nedir" data-tr="FRC Nedir?" data-en="What is FRC?">FRC Nedir?</a></li>
+                        <li><a href="#basarilarimiz" data-tr="Başarılarımız" data-en="Our Achievements">Başarılarımız</a></li>
+                        <li><a href="#sponsorlar" data-tr="Sponsorlar" data-en="Sponsors">Sponsorlar</a></li>
+                        <li><a href="#iletisim" data-tr="İletişim" data-en="Contact">İletişim</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MoonStar FRC Team. <span data-tr="Tüm hakları saklıdır." data-en="All rights reserved.">Tüm hakları saklıdır.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
